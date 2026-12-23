@@ -1,9 +1,7 @@
 # Python-journey
-I am learning Python and uploading my progress here.
-
-## Projects
+I am learning Python and uploading some projects  here.
 
 ## Goals
 - Learn Python 
-- Build useful programs
+- Build genuine useful/random programs
 - Learn Git and GitHub
